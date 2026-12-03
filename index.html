@@ -1,0 +1,175 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tasty Bites – Order Food Online</title>
+<meta name="description" content="Fresh, hot food delivered fast. Browse the menu, build your order and check out in seconds.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gHot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a1a"/><stop offset="1" stop-color="#ff3d4f"/></linearGradient>
+    <linearGradient id="gSun" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe066"/><stop offset="1" stop-color="#ffa62b"/></linearGradient>
+    <linearGradient id="gLeaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7bdc6a"/><stop offset="1" stop-color="#22a35a"/></linearGradient>
+    <linearGradient id="gBun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3b04f"/><stop offset="1" stop-color="#d98a2b"/></linearGradient>
+  </defs>
+</svg>
+
+<header class="nav">
+  <a class="brand" href="#top"><span class="logo" aria-hidden="true">🍴</span>Tasty Bites</a>
+  <nav aria-label="Main"><a href="#menu">Menu</a><a href="#how">How it works</a><a href="#offer">Offers</a></nav>
+  <button class="cartbtn" id="cartBtn" aria-label="Open cart">🛒 Cart <span id="count">0</span></button>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="orb o1"></div><div class="orb o2"></div>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill">🛵 Free delivery on orders over <span id="freeAt"></span></span>
+        <h1>Hungry? We’ve got <em>you covered.</em></h1>
+        <p>Fresh, hot and full of flavour. Pick your favourites and we’ll bring them to your door in about 30 minutes.</p>
+        <a class="btn" href="#menu">Order now</a>
+        <a class="btn ghost" href="#how">How it works</a>
+        <ul class="trust"><li><b>30 min</b> average delivery</li><li><b>4.9 ★</b> customer rating</li><li><b>100%</b> fresh ingredients</li></ul>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 520 460" role="img" aria-label="A burger, a pizza slice and a cold drink on a tray with steam rising">
+          <circle cx="260" cy="230" r="210" fill="#fff" opacity=".14"/>
+          <ellipse cx="260" cy="392" rx="210" ry="28" fill="#000" opacity=".18"/>
+          <rect x="60" y="330" width="400" height="56" rx="28" fill="#fff" opacity=".95"/>
+          <!-- burger -->
+          <g transform="translate(110 130)">
+            <path d="M0 78a110 78 0 0 1 220 0z" fill="url(#gBun)"/>
+            <g fill="#fff3d6"><ellipse cx="60" cy="38" rx="9" ry="5" transform="rotate(-20 60 38)"/><ellipse cx="110" cy="22" rx="9" ry="5"/><ellipse cx="158" cy="40" rx="9" ry="5" transform="rotate(20 158 40)"/><ellipse cx="90" cy="56" rx="8" ry="4.5"/><ellipse cx="136" cy="58" rx="8" ry="4.5"/></g>
+            <path d="M-8 84c20 14 36-10 56 4s36-10 56 4 36-10 56 4 36-10 56 2 24-2 20-8v-4H-8z" fill="url(#gLeaf)"/>
+            <path d="M-4 92h228l-20 24-34-14-34 14-34-14-34 14-34-14-34 14z" fill="url(#gSun)"/>
+            <rect x="-4" y="100" width="232" height="34" rx="17" fill="#6b3a22"/>
+            <path d="M0 140h220a8 8 0 0 1 0 0v14a28 28 0 0 1-28 28H28A28 28 0 0 1 0 154z" fill="url(#gBun)"/>
+          </g>
+          <!-- steam -->
+          <g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".6"><path d="M200 84c-14-20 14-30 0-52"/><path d="M262 70c-14-20 14-30 0-52"/><path d="M322 84c-14-20 14-30 0-52"/></g>
+          <!-- drink -->
+          <g transform="translate(372 190)">
+            <path d="M0 26h78l-12 128a12 12 0 0 1-12 11H24a12 12 0 0 1-12-11z" fill="#fff" opacity=".9"/>
+            <path d="M6 70h66l-8 84a12 12 0 0 1-12 11H26a12 12 0 0 1-12-11z" fill="url(#gHot)"/>
+            <rect x="-4" y="14" width="86" height="16" rx="8" fill="#ffe066"/>
+            <path d="M54 14l14-56" stroke="#22a35a" stroke-width="7" stroke-linecap="round"/>
+          </g>
+          <!-- pizza slice -->
+          <g transform="translate(26 218) rotate(-14 60 60)">
+            <path d="M0 0h110L55 130z" fill="url(#gSun)" stroke="#e29a2f" stroke-width="8" stroke-linejoin="round"/>
+            <path d="M0 0h110" stroke="#d98a2b" stroke-width="18" stroke-linecap="round"/>
+            <circle cx="36" cy="30" r="12" fill="#e53935"/><circle cx="74" cy="34" r="12" fill="#e53935"/><circle cx="56" cy="70" r="12" fill="#e53935"/>
+          </g>
+          <g fill="url(#gLeaf)"><circle cx="44" cy="90" r="9"/><circle cx="486" cy="120" r="12"/></g>
+          <g fill="#fff"><circle cx="470" cy="300" r="6" opacity=".7"/><circle cx="40" cy="410" r="8" opacity=".7"/></g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY TILES (filled by script) -->
+  <section class="wrap tiles-sec" aria-label="Popular categories">
+    <div class="tiles" id="tiles"></div>
+  </section>
+
+  <!-- MENU -->
+  <section class="sec" id="menu">
+    <div class="wrap">
+      <div class="head"><span class="eyebrow">Our menu</span><h2>Made fresh, just for you</h2></div>
+      <div class="tools">
+        <input id="q" type="search" placeholder="Search dishes" aria-label="Search dishes">
+        <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p id="none" class="none" hidden>No dishes match your search.</p>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="sec alt" id="how">
+    <div class="wrap">
+      <div class="head"><span class="eyebrow">How it works</span><h2>From craving to doorstep in 3 steps</h2></div>
+      <div class="cards">
+        <article class="card">
+          <div class="pic"><svg viewBox="0 0 300 180" role="img" aria-label="A menu card with a bowl"><rect width="300" height="180" fill="#fff1e6"/><rect x="80" y="26" width="140" height="128" rx="16" fill="#fff" stroke="#ffd2ad" stroke-width="3"/><path d="M104 78h92a46 38 0 0 1-92 0z" fill="url(#gHot)"/><path d="M110 74c10-22 28-22 40 0 10-18 28-18 40 0" fill="url(#gLeaf)"/><rect x="104" y="46" width="60" height="8" rx="4" fill="#ffc6a0"/></svg></div>
+          <h3>1. Choose your meal</h3><p>Browse the menu and add your favourite dishes to the cart.</p>
+        </article>
+        <article class="card">
+          <div class="pic"><svg viewBox="0 0 300 180" role="img" aria-label="A phone showing a successful payment"><rect width="300" height="180" fill="#effcf4"/><rect x="104" y="14" width="92" height="152" rx="18" fill="#2b1d16"/><rect x="112" y="28" width="76" height="124" rx="8" fill="#fff"/><circle cx="150" cy="78" r="22" fill="url(#gLeaf)"/><path d="M140 78l8 8 14-16" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="124" y="116" width="52" height="8" rx="4" fill="#cfe9d8"/><rect x="132" y="132" width="36" height="8" rx="4" fill="#cfe9d8"/></svg></div>
+          <h3>2. Check out</h3><p>Enter your address, pick how to pay and place your order.</p>
+        </article>
+        <article class="card">
+          <div class="pic"><svg viewBox="0 0 300 180" role="img" aria-label="A delivery scooter with a food box"><rect width="300" height="180" fill="#fff8df"/><path d="M0 142h300" stroke="#ffe08a" stroke-width="4" stroke-dasharray="14 12"/><circle cx="92" cy="134" r="22" fill="#2b1d16"/><circle cx="92" cy="134" r="9" fill="#ffd166"/><circle cx="214" cy="134" r="22" fill="#2b1d16"/><circle cx="214" cy="134" r="9" fill="#ffd166"/><path d="M92 134l34-52h46l42 52" fill="none" stroke="url(#gHot)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="M178 82l14-30h22" fill="none" stroke="#2b1d16" stroke-width="8" stroke-linecap="round"/><rect x="48" y="62" width="64" height="52" rx="10" fill="url(#gHot)"/><path d="M48 80h64" stroke="#fff" stroke-width="5" opacity=".7"/></svg></div>
+          <h3>3. Enjoy it hot</h3><p>Track your order and we’ll bring it straight to your door.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFER -->
+  <section class="wrap offer-sec" id="offer">
+    <div class="offer">
+      <svg class="offer-bg" viewBox="0 0 1100 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="1100" height="320" fill="url(#gHot)"/><circle cx="980" cy="40" r="190" fill="#fff" opacity=".1"/><circle cx="90" cy="320" r="150" fill="#fff" opacity=".1"/>
+        <g transform="translate(760 70)"><circle cx="110" cy="110" r="108" fill="url(#gSun)"/><circle cx="110" cy="110" r="84" fill="#f6c46a" stroke="#d98a2b" stroke-width="8"/><g fill="#e53935"><circle cx="76" cy="84" r="16"/><circle cx="140" cy="80" r="16"/><circle cx="110" cy="140" r="16"/><circle cx="64" cy="140" r="12"/><circle cx="158" cy="136" r="12"/></g><g fill="#2fbf71"><circle cx="110" cy="104" r="7"/><circle cx="90" cy="120" r="6"/></g></g>
+      </svg>
+      <div class="offer-in"><span class="eyebrow light">Delivery on us</span><h2>Free delivery on orders over <span class="minOffer"></span></h2><p>Add a little more to your cart and we’ll bring it to your door at no extra charge.</p><a class="btn white" href="#menu">Start your order</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand light" href="#top"><span class="logo" aria-hidden="true">🍴</span>Tasty Bites</a>
+    <small>Demo website. No real orders are placed or charged.</small>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Your order" aria-hidden="true">
+  <div class="d-head"><h2 id="dTitle">Your order</h2><button class="x" id="closeBtn" aria-label="Close">✕</button></div>
+
+  <div id="vCart" class="view">
+    <ul id="items" class="items"></ul>
+    <div id="emptyCart" class="empty"><div class="ill" id="emptyArt"></div><p>Your cart is empty.</p><a class="btn sm" href="#menu" id="browse">Browse the menu</a></div>
+    <div class="d-foot" id="cartFoot">
+      <div class="line"><span>Subtotal</span><span id="sub"></span></div>
+      <div class="line"><span>Delivery</span><span id="fee"></span></div>
+      <div class="line tot"><span>Total</span><span id="tot"></span></div>
+      <button class="btn full" id="toCheckout">Checkout</button>
+    </div>
+  </div>
+
+  <form id="vForm" class="view form" hidden novalidate>
+    <label>Full name<input name="name" required autocomplete="name"></label>
+    <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+    <label>Delivery address<input name="addr" required autocomplete="street-address"></label>
+    <label>Notes for the kitchen (optional)<input name="note"></label>
+    <fieldset><legend>Payment</legend>
+      <label class="radio"><input type="radio" name="pay" value="Pay on delivery" checked> Pay on delivery</label>
+      <label class="radio"><input type="radio" name="pay" value="Card"> Card (demo)</label>
+    </fieldset>
+    <p id="err" class="err" role="alert"></p>
+    <div class="row"><button type="button" class="btn sm ghost-d" id="back">← Back</button><button class="btn sm" type="submit" id="place">Place order</button></div>
+  </form>
+
+  <div id="vDone" class="view done" hidden>
+    <div class="ill big" id="doneArt"></div>
+    <h3>Thank you, <span id="dName"></span>!</h3>
+    <p>Order <b id="dNo"></b> is confirmed. Estimated delivery: <b id="eta"></b> minutes.</p>
+    <ol class="track" id="track" aria-label="Order progress">
+      <li>Order received</li><li>Preparing your food</li><li>On the way</li><li>Delivered</li>
+    </ol>
+    <button class="btn full" id="newOrder">Order something else</button>
+  </div>
+</aside>
+<script src="script.js"></script>
+</body>
+</html>
